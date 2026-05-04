@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота</title>
+</head>
+<body>
+
+    <h3>Завдання 1: Кольори фону</h3>
+    <select id="colorSelect">
+        <option value="white">Білий</option>
+        <option value="brown">Коричневий</option>
+        <option value="lightblue">Голубий</option>
+        <option value="green">Зелений</option>
+    </select>
+
+    <hr>
+
+    <h3>Завдання 2: Тест (І-НЕ)</h3>
+    A: <select id="inputA"><option value="0">0</option><option value="1">1</option></select>
+    B: <select id="inputB"><option value="0">0</option><option value="1">1</option></select>
+    Результат: <select id="userResult"><option value="0">0</option><option value="1">1</option></select>
+    <button id="nandCheckBtn">Наведіть для перевірки (НКК)</button>
+
+    <hr>
+
+    <h3>Завдання 3: Хто скаче?</h3>
+    <input type="radio" name="animal" value="1"> Слон <br>
+    <input type="radio" name="animal" value="2" id="correctAnimal"> Зайчик <br>
+    <input type="radio" name="animal" value="3"> Черепаха <br>
+    <button id="quizBtn">Перевірити</button>
+
+    <hr>
+    <h3>Завдання 4: Реєстрація</h3>
+    <form>
+        Логін: <input type="text" required><br>
+        Пароль: <input type="password" required><br>
+        ПІБ: <input type="text"><br>
+        <button type="submit">Зареєструватись</button>
+    </form>
+
+    <hr>
+
+    <h3>Завдання 5: Обчислення суми</h3>
+    <input type="number" id="num1"> + 
+    <input type="number" id="num2">
+    <button id="sumBtn">=</button>
+    <input type="text" id="sumResult" readonly placeholder="Результат">
+
+    <hr>
+
+    <h3>Завдання 6: Email</h3>
+    <form action="mailto:dennis@example.com" method="post" enctype="text/plain">
+        <textarea name="message" placeholder="Ваше повідомлення"></textarea><br>
+        <input type="submit" value="Відправити">
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
